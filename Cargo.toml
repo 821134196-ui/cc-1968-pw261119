@@ -1,0 +1,23 @@
+[package]
+name = "stack-market"
+version = "0.1.0"
+edition = "2021"
+description = "Stack-bytecode admission control for an automated plugin marketplace"
+license = "MIT"
+
+[lib]
+name = "stack_market"
+path = "src/lib.rs"
+
+[[bin]]
+name = "svm"
+path = "src/bin/svm.rs"
+
+[[bin]]
+name = "marketd"
+path = "src/bin/marketd.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

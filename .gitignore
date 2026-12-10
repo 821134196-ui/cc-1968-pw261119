@@ -10,6 +10,7 @@ __pycache__/
 .next/
 .nuxt/
 target/
+.lake/
 dist/
 coverage/
 playwright-report/
